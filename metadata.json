@@ -1,0 +1,5 @@
+{
+  "name": "Artist Equity - Music Investment Sim",
+  "description": "A sophisticated investment simulation platform where users can 'invest' in music artists. Features real-time price charts, portfolio management, and an AI-driven market simulation that visualizes the impact of viral trends and events on artist value.",
+  "requestFramePermissions": []
+}
